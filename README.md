@@ -53,8 +53,11 @@ to technology in the first place.
 ## 🛠 Tools I use
 
 **Languages:** TypeScript · Python · Java · Dart · JavaScript · SQL
+
 **Frameworks & platforms:** Flutter · Flask · Firebase · MentraOS
+
 **Design & research:** Figma · usability testing · user interviews
+
 **Other:** Git · pandas
 
 ## 🔍 Interests
