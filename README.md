@@ -1,44 +1,65 @@
-# 👋 Rediet Ababayehu - CS Student 
+# Hi, I'm Rediet (Red) 👋
 
-Hello! I'm Rediet, a Computer Science student at Trinity Western University. My journey into tech began with a fascination for human-computer interaction, sparked by a UX design course in 9th grade. This experience led me to explore the world of software engineering, where I'm continually inspired to build and understand both frontend and backend systems.
+I build technology with and for people who are usually overlooked.
+Computer Science @ Trinity Western University · Graduating April 2027 · Langley, BC
 
-## 🛠 Tech Stack
-Here are some of the technologies I use:
+---
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=Python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=Java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat&logo=Flask&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+## 💡 Why I do this work
 
-## 🌟 Highlighted Project: Programming Language Analysis API
-This project exemplifies my skills in data analysis and backend development, offering insights into programming language trends.
+I got into tech through design, not code. A UX design course in 9th grade showed me
+that every app is a set of decisions about *who* it's built for, and that those
+decisions quietly leave people out. That idea has shaped everything I've built since.
 
-## 🔍 Current Focus
-Currently enhancing my Java skills and exploring both frontend and backend technologies to develop comprehensive systems.
+Assistive technology is where that idea matters most. For a blind child, a
+well-designed tool can mean exploring a garden or reading a book independently,
+and a poorly designed one gets abandoned in a drawer. A lot of assistive tech is
+expensive, built without input from the people who use it, or designed for adults
+when kids need something different. I want to help change that and contribute to the tech world positively
 
-## 🎓 Education
-- **Trinity Western University, Langley, BC, Canada**
-- **Bachelor of Science in Computer Science**, Graduating April 2027
-- **GPA:** 4.13 / 4.3
+## 🎨 How I build
 
-#### 💼 Skills
-- **Programming Languages and Libraries:** Python, Pandas, matplotlib, HTML, CSS, JavaScript
+- **Design with people, not just for them** Before writing code for GardenPro, I
+  reached out to the blind and low-vision community to understand what children
+  and families actually needed.
+- **Test with real users** I ran a 13-participant usability study and changed
+  the design based on what I saw, not what I assumed.
+- **Design for the senses people actually use** Audio-first interfaces, haptic
+  feedback, and braille aren't add-ons. Sometimes they're the whole interface.
+- **Make it affordable** Accessibility shouldn't depend on what a family can pay.
 
-## 🚀 Other Projects: 
+## 🚀 What I'm currently working on
 
-1. **Spotify Time Machine** 
-- _Technologies Used_: Python, BeautifulSoup, Spotify API
-- Developed an app to create playlists with the top 100 songs from any given year.
-- Used BeautifulSoup to scrape data and manipulate date parameters on the Billboard website.
-- Implemented OAuth authentication for secure Spotify API interactions.
+- **GardenPro**: an audio-first AR app on smart glasses that helps blind and
+  low-vision children identify plants and get spoken care guidance. I built the
+  full system, including a confidence-aware response architecture (CARA) that
+  changes how the app speaks depending on how sure it is. *IEEE paper accepted.*
+- **Braille learning software**: curriculum and software for refreshable braille
+  displays, designed to help children learn screen readers and their connection with braille displays.
+  Developed with input from teachers of students with visual impairments.
 
-2. **Stock News Notifier** 
-- _Technologies Used_: Python, Polygon API, Twilio API, NewsAPI
-- Built an SMS notification system for stock price changes with relevant news headlines.
-- Integrated Polygon, News API, and Twilio for a seamless user experience.
-- Ensured application security by using environment variables for API keys.
+## 📄 Publications
+
+- [Extremism research paper title], IEEE UEMCON 2025 ([link])
+- [GardenPro / CARA paper title], IEEE UEMCON 2026 (accepted)
+
+## 🤝 Beyond code
+
+I've taught coding courses to children with New Hope Community. Watching kids
+realize they can build things is a big part of why I care about who gets access
+to technology in the first place.
+
+## 🛠 Tools I use
+
+**Languages:** TypeScript · Python · Java · Dart · JavaScript · SQL
+**Frameworks & platforms:** Flutter · Flask · Firebase · MentraOS
+**Design & research:** Figma · usability testing · user interviews
+**Other:** Git · pandas
+
+## 🔍 Interests
+
+Accessibility · UX research · Human-computer interaction · Assistive technology · Inclusive design
+
 
 ## 📫 Connect With Me
 🌐 Website: [redietababayehu.github.io](https://redietababayehu.github.io) 
