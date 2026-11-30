@@ -40,7 +40,7 @@ when kids need something different. I want to help change that and contribute to
 
 ## 📄 Publications
 
-- [Extremism research paper title], IEEE UEMCON 2025 ([link])
+- [Extremism research paper title], IEEE UEMCON 2025 (https://ieeexplore.ieee.org/document/11267570)
 - [GardenPro / CARA paper title], IEEE UEMCON 2026 (accepted)
 
 ## 🤝 Beyond code
