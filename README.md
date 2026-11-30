@@ -40,9 +40,9 @@ when kids need something different. I want to help change that and contribute to
 
 ## 📄 Publications
 
-- [Stance Analysis of YouTube Comments on Videos About Severe Extremist Attacks], IEEE UEMCON 2025 (https://ieeexplore.ieee.org/document/11267570)
-- [GardenPro: Confidence-Aware Plant Identification and Longitudinal Tracking
-Using Audio-First Smart Glasses for Accessible Gardening], IEEE UEMCON 2026 (accepted)
+- Stance Analysis of YouTube Comments on Videos About Severe Extremist Attacks, IEEE UEMCON 2025 (https://ieeexplore.ieee.org/document/11267570)
+- GardenPro: Confidence-Aware Plant Identification and Longitudinal Tracking
+Using Audio-First Smart Glasses for Accessible Gardening, IEEE UEMCON 2026 (accepted)
 
 ## 🤝 Beyond code
 
